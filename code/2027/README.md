@@ -1,0 +1,5 @@
+# LALLPI v2 (2027): in development
+
+**Not released. Everything in this folder is work in progress and subject to major revision. Do not cite or use it.** The current release is v1 (`code/2025/`, tag `v2025.1`).
+
+v2 replaces the V-Party rhetoric score with our own, based on presidents' annual addresses. The pipeline scripts will go here.

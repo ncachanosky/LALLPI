@@ -1,6 +1,12 @@
 project:
   type: website
   execute-dir: project
+  # Keep the unreleased v2 (2027) folders off the public site.
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!code/2027/"
+    - "!data/2027/"
 
 website:
   title: "LALLPI"

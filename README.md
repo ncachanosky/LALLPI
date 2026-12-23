@@ -15,6 +15,11 @@ Full methodology: see the Documentation page on the project website.
 
 Authors: Nicolas Cachanosky (The University of Texas at El Paso), J. P. Bastos (University of Austin), and Alexandre Padilla (Metropolitan State University of Denver).
 
+## Version status
+
+- **v1 (`code/2025/`, `data/2025/`)** is the current release, tagged `v2025.1`.
+- **v2 (`code/2027/`, `data/2027/`)** is work in progress. It is not released, is subject to major revisions, and should not be cited or used.
+
 ## Repository layout
 
 Each index vintage is self-contained under matching `code/<year>/` and
