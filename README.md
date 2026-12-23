@@ -3,7 +3,7 @@
 The [**Latin American Left-Leaning Populism Index (LALLPI)**](https://lallpi.netlify.app/) measures active left-leaning populism in ~21 Latin American countries from 2000 onward, by combining populist rhetoric with populist policy outcomes -- rather than rhetoric alone.
 
 ```
-POP = POP_R * (EP + IP)
+POP = POP_R * (EP + IP) / 2
 ```
 
 - `POP_R` -- V-Party's populism (rhetoric) score, [0, 1], president's party.
