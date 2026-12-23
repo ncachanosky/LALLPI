@@ -15,11 +15,11 @@ BOL,2001,Hugo Banzer,,,not_found,,,1640,no,no
 BOL,2002,Jorge Quiroga,,,not_found,,Quiroga held office for more days than Sánchez de Lozada,1240,no,no
 BOL,2003,Gonzalo Sánchez de Lozada,annual address,2003-08-06,secondary_text,https://www.bolivia.com/noticias/autonoticias/detallenoticia15154.asp,,2303,no,no
 BOL,2004,Carlos Mesa,,,not_found,,,2314,no,no
-BOL,2005,Eduardo Rodríguez Veltzé,,,not_found,,Rodríguez held office for more days than Mesa,1041,no,no
-BOL,2006,Evo Morales,inaugural,2006-01-22,address_known_no_text,https://perio.unlp.edu.ar/catedras/historiaamericalatina/wp-content/uploads/sites/162/2020/08/Extracto-Discurso-de-Evo-Morales.pdf,Extract only,2132,no,no
-BOL,2007,Evo Morales,,,not_found,,,860,no,no
+BOL,2005,Eduardo Rodríguez Veltzé,annual address,2005-08-06,secondary_text,https://www.bolivia.com/noticias/AutoNoticias/DetalleNoticia28053.asp,Presents the 2004-2005 report to Congress; mostly covers the Mesa government,1041,no,no
+BOL,2006,Evo Morales,inaugural,2006-01-22,secondary_text,http://sedici.unlp.edu.ar/bitstream/handle/10915/47813/Bolivia_-_Discurso_de_posesi%C3%B3n_del_presidente_Evo_Morales_Aima__28_p._.pdf?sequence=5&isAllowed=y,University repository copy,2132,no,no
+BOL,2007,Evo Morales,annual address,2007-01-22,secondary_text,https://revistazoom.com.ar/informe-del-presidente-de-la-republica-de-bolivia-evo-morales-ayma-en-su-primer-ano-de-gestion/,Confirm the date,860,no,no
 BOL,2008,Evo Morales,annual address,,address_known_no_text,https://revistazoom.com.ar/evo-cumplio-dos-anos-en-el-gobierno-y-bolivia-comienza-a-ponerse-de-pie/,Reported as six hours long,918,no,no
-BOL,2009,Evo Morales,,,not_found,,,2308,no,no
+BOL,2009,Evo Morales,annual address,2009-01-22,secondary_text,https://www.alainet.org/es/active/35816?language=pt,,2308,no,no
 BOL,2010,Evo Morales,annual address,2010-01-22,address_known_no_text,https://www.lostiempos.com/actualidad/nacional/20100122/evo-morales-alvaro-garcia-asumen-su-segundo-periodo,Inaugural combined with annual report,2695,no,no
 BOL,2011,Evo Morales,,,not_found,,,2747,no,no
 BOL,2012,Evo Morales,,,not_found,,,1342,no,no
@@ -41,7 +41,7 @@ ECU,2013,Rafael Correa,inaugural,2013-05-24,official_text,https://www.presidenci
 ECU,2014,Rafael Correa,annual address,2014-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2014/05/2014-15-24-INFORME-A-LA-NACI%C3%93N-Segunda-Parte.pdf,PARTIAL: second part only; first part still to find,11121,no,no
 ECU,2015,Rafael Correa,annual address,2015-05-24,address_known_no_text,https://repositorio.ute.edu.ec/server/api/core/bitstreams/e38f3ef5-16fb-43b6-8533-2c4428c26bd9/content,Thesis summarizes the address,15263,no,no
 ECU,2016,Rafael Correa,annual address,2016-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2016/08/2016.05.24-Discurso-Informe-a-la-Naci%C3%B3n-2016.pdf,,14997,no,no
-ECU,2017,Lenín Moreno,inaugural,2017-05-24,address_known_no_text,https://www.eluniverso.com/noticias/2017/05/24/nota/6198136/lenin-moreno-asume-presidencia-ecuador/,News report only,11123,no,no
+ECU,2017,Lenín Moreno,inaugural,2017-05-24,official_text,http://www.presidencia.gob.ec/wp-content/uploads/downloads/2017/06/2017.05.24-DISCURSO-POSESI%C3%93N-ANTE-LA-ASAMBLEA-NACIONAL.pdf,Address taken from an academic citation; link not tested,11123,no,no
 ECU,2018,Lenín Moreno,annual address,2018-05-24,official_text,https://www.comunicacion.gob.ec/informe-a-la-nacion-por-parte-del-presidente-de-la-republica-lenin-moreno/,Download page,11201,no,no
 ECU,2019,Lenín Moreno,annual address,2019-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2019/05/2019.05.24-INFORME-A-LA-NACI%C3%93N.pdf,,12575,no,no
 ECU,2020,Lenín Moreno,annual address,2020-05-24,address_known_no_text,https://www.primicias.ec/noticias/politica/palabras-lenin-moreno-informe-nacion/,News report only,7689,no,no
@@ -49,7 +49,7 @@ ECU,2021,Guillermo Lasso,inaugural,2021-05-24,official_text,https://www.presiden
 ECU,2022,Guillermo Lasso,annual address,2022-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2022/05/2022.05.24-INFORME-A-LA-NACION.pdf,,8452,no,no
 ECU,2023,Guillermo Lasso,annual address,2023-05-24,official_text,https://www.comunicacion.gob.ec/discurso-del-presidente-de-la-republica-guillermo-lasso-durante-el-informe-a-la-nacion-2023/,"Download page; the Assembly had been dissolved on 17 May, so check the setting",2485,no,no
 ECU,2024,Daniel Noboa,annual address,2024-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2024/05/2024.05.24-INFORME-A-LA-NACION-ANTE-LA-ASAMBLEA-NACIONAL-1.pdf,,1890,no,no
-ECU,2025,Daniel Noboa,,,not_found,,,2976,no,no
+ECU,2025,Daniel Noboa,inaugural,2025-05-24,official_text,https://www.presidencia.gob.ec/wp-content/uploads/downloads/2025/05/2025.05.24-DISCURSO-POSESION-PRESIDENCIAL-1.pdf,Inaugural for a new term,2976,no,no
 MEX,2014,Enrique Peña Nieto,annual message,2014-09-02,official_text,https://consulmex.sre.gob.mx/kansascity/images/stories/PDF/mensaje_presidente.pdf,,9986,no,no
 MEX,2015,Enrique Peña Nieto,annual message,2015-09-02,address_known_no_text,https://www.excelsior.com.mx/nacional/2015/09/02/1043617,"Linked document may be the written report, not the speech",10385,no,no
 MEX,2016,Enrique Peña Nieto,recorded message,2016-09-01,excluded,https://www.gob.mx/epn/prensa/version-estenografica-mensaje-grabado-del-presidente-de-los-estados-unidos-mexicanos-enrique-pena-nieto-con-motivo-del-dialogo-con-jovenes?tab=,Treated as missing: short recorded message before a youth town hall,9028,no,no
@@ -63,7 +63,7 @@ MEX,2023,Andrés Manuel López Obrador,annual message,,official_text,https://www
 MEX,2024,Andrés Manuel López Obrador,annual message,2024-09-01,official_text,https://www.gob.mx/presidencia/es/articulos/version-estenografica-6-informe-de-gobierno?idiom=es,Delivered at a mass event in the Zócalo,20528,no,no
 MEX,2025,Claudia Sheinbaum,annual message,2025-09-01,secondary_text,https://www.sinembargo.mx/wp-content/uploads/2025/09/primer-informe-gobierno-claudia-sheinbaum-discurso-integro.pdf,Official transcript hosted by a news site,19252,no,no
 SLV,2004,Elías Antonio Saca,inaugural,,not_found,,,5942,no,no
-SLV,2009,Mauricio Funes,inaugural,,not_found,,,1282,no,no
+SLV,2009,Mauricio Funes,inaugural,2009-06-01,secondary_text,https://www.diputados.gob.mx/sedia/sia/spe/SPE-CI-A-08-09.pdf,Reproduced in a Mexican Congress briefing,1282,no,no
 SLV,2014,Salvador Sánchez Cerén,inaugural,2014-06-01,address_known_no_text,https://www.elfaro.net/es/201406/noticias/15474/,News report only,2114,no,no
 SLV,2015,Salvador Sánchez Cerén,annual address,2015-06-01,address_known_no_text,https://www.slideshare.net/slideshow/documento-el-salvador-ao-poltico-20152016/62585333,FUSADES report cites the official text,2452,no,no
 SLV,2016,Salvador Sánchez Cerén,annual address,,not_found,,,3366,no,no
