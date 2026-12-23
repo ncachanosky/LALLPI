@@ -21,4 +21,4 @@
 - Bolivia: the yearly report to the legislature.
 - Mexico: the September message on the government report. 2016 is treated as missing because only a short recorded message exists.
 
-`TEXT_VERIFIED` stays `no` until someone has opened the full text and checked the speaker, date and completeness.
+`TEXT_VERIFIED` stays `no` until someone has opened the full text and checked the speaker, date and completeness. `partial` means a text is in hand but part of the address is, or may be, missing.
